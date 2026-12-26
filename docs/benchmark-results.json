@@ -1,0 +1,366 @@
+{
+  "errors": [],
+  "landingOverflow": false,
+  "squat": {
+    "live": {
+      "perf": {
+        "fps": 24.066230265717074,
+        "inferEma": 12.618842828540942,
+        "frameEma": 12.901879844212562,
+        "delegate": "GPU",
+        "frames": 260,
+        "p50": 13.5,
+        "p95": 16.09999999962747
+      },
+      "reps": 4
+    },
+    "bench": {
+      "n": 200,
+      "delegate": "GPU",
+      "resolution": "540x960",
+      "inferP50": 11,
+      "inferP95": 14.200000001117587,
+      "inferMean": 11.392000000057742,
+      "pipelineP50": 11.099999999627471,
+      "pipelineP95": 14.300000000745058,
+      "maxFps": 90.09009009311362,
+      "modelLoadMs": 7723.5,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028A1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "replay": {
+      "frames": 241,
+      "poseFoundPct": 100,
+      "minAngle": 85.40250933075204,
+      "maxAngle": 158.27383126067386,
+      "values": [
+        "t=0 torsoLean=12.9 frontal=1 kneeRatio=0.7 ankleVis=0.95",
+        "t=0.25 torsoLean=13.99 frontal=1 kneeRatio=0.65 ankleVis=0.95",
+        "t=0.5 torsoLean=23.66 frontal=1 kneeRatio=0.79 ankleVis=0.96",
+        "t=0.75 torsoLean=35.22 frontal=1 kneeRatio=0.91 ankleVis=0.97",
+        "t=1 torsoLean=40.82 frontal=1 kneeRatio=1.01 ankleVis=0.98",
+        "t=1.25 torsoLean=42.75 frontal=1 kneeRatio=0.98 ankleVis=0.98",
+        "t=1.5 torsoLean=34.52 frontal=1 kneeRatio=0.8 ankleVis=0.98",
+        "t=1.75 torsoLean=18.49 frontal=1 kneeRatio=0.7 ankleVis=0.98",
+        "t=2 torsoLean=14.47 frontal=1 kneeRatio=0.65 ankleVis=0.97",
+        "t=2.25 torsoLean=14.34 frontal=1 kneeRatio=0.63 ankleVis=0.96",
+        "t=2.5 torsoLean=17.95 frontal=1 kneeRatio=0.63 ankleVis=0.95",
+        "t=2.75 torsoLean=15.17 frontal=1 kneeRatio=0.65 ankleVis=0.95",
+        "t=3 torsoLean=24.36 frontal=1 kneeRatio=0.76 ankleVis=0.96",
+        "t=3.25 torsoLean=37.23 frontal=1 kneeRatio=0.89 ankleVis=0.97",
+        "t=3.5 torsoLean=39.45 frontal=1 kneeRatio=1 ankleVis=0.98",
+        "t=3.75 torsoLean=40.7 frontal=1 kneeRatio=1 ankleVis=0.98",
+        "t=4 torsoLean=36.64 frontal=1 kneeRatio=0.86 ankleVis=0.98",
+        "t=4.25 torsoLean=24.82 frontal=1 kneeRatio=0.75 ankleVis=0.99",
+        "t=4.5 torsoLean=16.72 frontal=1 kneeRatio=0.66 ankleVis=0.97",
+        "t=4.75 torsoLean=16.01 frontal=1 kneeRatio=0.63 ankleVis=0.96",
+        "t=5 torsoLean=19.73 frontal=1 kneeRatio=0.63 ankleVis=0.96",
+        "t=5.25 torsoLean=15.01 frontal=1 kneeRatio=0.65 ankleVis=0.96",
+        "t=5.5 torsoLean=24.35 frontal=1 kneeRatio=0.79 ankleVis=0.97",
+        "t=5.75 torsoLean=33.1 frontal=1 kneeRatio=0.9 ankleVis=0.98",
+        "t=6 torsoLean=40.03 frontal=1 kneeRatio=1 ankleVis=0.98",
+        "t=6.25 torsoLean=42.46 frontal=1 kneeRatio=0.98 ankleVis=0.99",
+        "t=6.5 torsoLean=40.81 frontal=1 kneeRatio=0.86 ankleVis=0.98",
+        "t=6.75 torsoLean=29.37 frontal=1 kneeRatio=0.78 ankleVis=0.99",
+        "t=7 torsoLean=17.34 frontal=1 kneeRatio=0.66 ankleVis=0.98",
+        "t=7.25 torsoLean=13.66 frontal=1 kneeRatio=0.63 ankleVis=0.96",
+        "t=7.5 torsoLean=12.55 frontal=1 kneeRatio=0.62 ankleVis=0.95",
+        "t=7.75 torsoLean=12.74 frontal=1 kneeRatio=0.64 ankleVis=0.94",
+        "t=8 torsoLean=26.59 frontal=1 kneeRatio=0.78 ankleVis=0.96",
+        "t=8.25 torsoLean=35.73 frontal=1 kneeRatio=0.88 ankleVis=0.97",
+        "t=8.5 torsoLean=40.36 frontal=1 kneeRatio=0.99 ankleVis=0.98",
+        "t=8.75 torsoLean=40.74 frontal=1 kneeRatio=0.98 ankleVis=0.98",
+        "t=9 torsoLean=34.46 frontal=1 kneeRatio=0.82 ankleVis=0.99",
+        "t=9.25 torsoLean=21.84 frontal=1 kneeRatio=0.75 ankleVis=0.99",
+        "t=9.5 torsoLean=12.12 frontal=1 kneeRatio=0.65 ankleVis=0.97",
+        "t=9.75 torsoLean=11.54 frontal=1 kneeRatio=0.63 ankleVis=0.95",
+        "t=10 torsoLean=11.38 frontal=1 kneeRatio=0.64 ankleVis=0.94"
+      ],
+      "reps": [
+        {
+          "i": 1,
+          "score": 100,
+          "min": 90,
+          "issues": []
+        },
+        {
+          "i": 2,
+          "score": 100,
+          "min": 88,
+          "issues": []
+        },
+        {
+          "i": 3,
+          "score": 100,
+          "min": 97,
+          "issues": []
+        },
+        {
+          "i": 4,
+          "score": 100,
+          "min": 88,
+          "issues": []
+        }
+      ]
+    },
+    "wallMs": 30001
+  },
+  "pushup": {
+    "live": {
+      "perf": {
+        "fps": 23.328149300138627,
+        "inferEma": 14.089521477689194,
+        "frameEma": 14.359312976637327,
+        "delegate": "GPU",
+        "frames": 533,
+        "p50": 12.600000001490116,
+        "p95": 15.5
+      },
+      "reps": 5
+    },
+    "bench": {
+      "n": 200,
+      "delegate": "GPU",
+      "resolution": "640x360",
+      "inferP50": 10.900000000372529,
+      "inferP95": 13.800000000745058,
+      "inferMean": 11.228500000089406,
+      "pipelineP50": 11.099999999627471,
+      "pipelineP95": 14,
+      "maxFps": 90.09009009311362,
+      "modelLoadMs": 779,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028A1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "replay": {
+      "frames": 496,
+      "poseFoundPct": 100,
+      "minAngle": 92.14073549692766,
+      "maxAngle": 165.6803015079752,
+      "values": [
+        "t=0 bodyLine=173.66 bodyTilt=83.52 ankleVis=0.8",
+        "t=0.25 bodyLine=169.64 bodyTilt=87.48 ankleVis=0.77",
+        "t=0.5 bodyLine=170.01 bodyTilt=88.43 ankleVis=0.76",
+        "t=0.75 bodyLine=170.22 bodyTilt=89.22 ankleVis=0.77",
+        "t=1 bodyLine=169.98 bodyTilt=89.05 ankleVis=0.78",
+        "t=1.25 bodyLine=171.48 bodyTilt=86.04 ankleVis=0.77",
+        "t=1.5 bodyLine=172.3 bodyTilt=82.05 ankleVis=0.77",
+        "t=1.75 bodyLine=171.96 bodyTilt=78.61 ankleVis=0.79",
+        "t=2 bodyLine=168.87 bodyTilt=76.58 ankleVis=0.8",
+        "t=2.25 bodyLine=166.14 bodyTilt=75.65 ankleVis=0.78",
+        "t=2.5 bodyLine=165.96 bodyTilt=76.3 ankleVis=0.78",
+        "t=2.75 bodyLine=166.56 bodyTilt=78.12 ankleVis=0.77",
+        "t=3 bodyLine=167.35 bodyTilt=80.64 ankleVis=0.78",
+        "t=3.25 bodyLine=169.16 bodyTilt=83.9 ankleVis=0.76",
+        "t=3.5 bodyLine=168.86 bodyTilt=86.76 ankleVis=0.75",
+        "t=3.75 bodyLine=171.83 bodyTilt=88.75 ankleVis=0.74",
+        "t=4 bodyLine=170.82 bodyTilt=89.08 ankleVis=0.75",
+        "t=4.25 bodyLine=170.72 bodyTilt=88.65 ankleVis=0.77",
+        "t=4.5 bodyLine=172.74 bodyTilt=86.24 ankleVis=0.77",
+        "t=4.75 bodyLine=171.55 bodyTilt=82.91 ankleVis=0.77",
+        "t=5 bodyLine=171.21 bodyTilt=78.42 ankleVis=0.77",
+        "t=5.25 bodyLine=170.45 bodyTilt=76.6 ankleVis=0.79",
+        "t=5.5 bodyLine=164.68 bodyTilt=74.99 ankleVis=0.79",
+        "t=5.75 bodyLine=163.97 bodyTilt=75.19 ankleVis=0.78",
+        "t=6 bodyLine=164.03 bodyTilt=75.71 ankleVis=0.78",
+        "t=6.25 bodyLine=164.3 bodyTilt=77.12 ankleVis=0.78",
+        "t=6.5 bodyLine=168.18 bodyTilt=80.13 ankleVis=0.79",
+        "t=6.75 bodyLine=169.56 bodyTilt=83.36 ankleVis=0.77",
+        "t=7 bodyLine=169.09 bodyTilt=87.15 ankleVis=0.76",
+        "t=7.25 bodyLine=170 bodyTilt=88.58 ankleVis=0.76",
+        "t=7.5 bodyLine=172.78 bodyTilt=89.31 ankleVis=0.78",
+        "t=7.75 bodyLine=172.62 bodyTilt=88.97 ankleVis=0.79",
+        "t=8 bodyLine=170.79 bodyTilt=86.32 ankleVis=0.8",
+        "t=8.25 bodyLine=171.56 bodyTilt=82.64 ankleVis=0.79",
+        "t=8.5 bodyLine=171.81 bodyTilt=78.61 ankleVis=0.78",
+        "t=8.75 bodyLine=172.29 bodyTilt=76.16 ankleVis=0.8",
+        "t=9 bodyLine=165.57 bodyTilt=74.55 ankleVis=0.8",
+        "t=9.25 bodyLine=163.51 bodyTilt=74.71 ankleVis=0.79",
+        "t=9.5 bodyLine=164.23 bodyTilt=74.96 ankleVis=0.79",
+        "t=9.75 bodyLine=166.16 bodyTilt=76.47 ankleVis=0.8",
+        "t=10 bodyLine=167.48 bodyTilt=79.12 ankleVis=0.8",
+        "t=10.25 bodyLine=170.85 bodyTilt=83.11 ankleVis=0.78",
+        "t=10.5 bodyLine=170.85 bodyTilt=85.81 ankleVis=0.75",
+        "t=10.75 bodyLine=174.42 bodyTilt=88.98 ankleVis=0.76",
+        "t=11 bodyLine=173.85 bodyTilt=89.96 ankleVis=0.76",
+        "t=11.25 bodyLine=174.1 bodyTilt=89.82 ankleVis=0.77",
+        "t=11.5 bodyLine=173.93 bodyTilt=88.27 ankleVis=0.77",
+        "t=11.75 bodyLine=173.67 bodyTilt=85.58 ankleVis=0.77",
+        "t=12 bodyLine=173.15 bodyTilt=82.35 ankleVis=0.77",
+        "t=12.25 bodyLine=172.55 bodyTilt=78.76 ankleVis=0.78",
+        "t=12.5 bodyLine=170.97 bodyTilt=76.32 ankleVis=0.79",
+        "t=12.75 bodyLine=167.86 bodyTilt=75.57 ankleVis=0.8",
+        "t=13 bodyLine=165.34 bodyTilt=75.59 ankleVis=0.8",
+        "t=13.25 bodyLine=164.01 bodyTilt=76.02 ankleVis=0.8",
+        "t=13.5 bodyLine=167.65 bodyTilt=76.95 ankleVis=0.81",
+        "t=13.75 bodyLine=168.82 bodyTilt=79.33 ankleVis=0.81",
+        "t=14 bodyLine=170.83 bodyTilt=82.47 ankleVis=0.79",
+        "t=14.25 bodyLine=169.46 bodyTilt=85.9 ankleVis=0.77",
+        "t=14.5 bodyLine=172.11 bodyTilt=88.03 ankleVis=0.78",
+        "t=14.75 bodyLine=173.67 bodyTilt=89.4 ankleVis=0.79",
+        "t=15 bodyLine=173.01 bodyTilt=89.51 ankleVis=0.79",
+        "t=15.25 bodyLine=172.19 bodyTilt=88.43 ankleVis=0.8",
+        "t=15.5 bodyLine=172.12 bodyTilt=85.57 ankleVis=0.8",
+        "t=15.75 bodyLine=172.93 bodyTilt=82.13 ankleVis=0.78",
+        "t=16 bodyLine=171.71 bodyTilt=78.3 ankleVis=0.79",
+        "t=16.25 bodyLine=168.42 bodyTilt=75.73 ankleVis=0.79",
+        "t=16.5 bodyLine=163.62 bodyTilt=74.73 ankleVis=0.8",
+        "t=16.75 bodyLine=163.82 bodyTilt=74.91 ankleVis=0.81",
+        "t=17 bodyLine=162.51 bodyTilt=75.02 ankleVis=0.81",
+        "t=17.25 bodyLine=162.75 bodyTilt=77.02 ankleVis=0.81",
+        "t=17.5 bodyLine=166.6 bodyTilt=79.22 ankleVis=0.81",
+        "t=17.75 bodyLine=171.91 bodyTilt=83.06 ankleVis=0.79",
+        "t=18 bodyLine=173.15 bodyTilt=86.42 ankleVis=0.77",
+        "t=18.25 bodyLine=172.54 bodyTilt=88.82 ankleVis=0.77",
+        "t=18.5 bodyLine=174.39 bodyTilt=89.87 ankleVis=0.77",
+        "t=18.75 bodyLine=175.03 bodyTilt=89.9 ankleVis=0.76",
+        "t=19 bodyLine=173.97 bodyTilt=89.3 ankleVis=0.76",
+        "t=19.25 bodyLine=173.64 bodyTilt=86.3 ankleVis=0.77",
+        "t=19.5 bodyLine=171.5 bodyTilt=82.4 ankleVis=0.76",
+        "t=19.75 bodyLine=169.15 bodyTilt=78.05 ankleVis=0.77",
+        "t=20 bodyLine=167.59 bodyTilt=75.95 ankleVis=0.79",
+        "t=20.25 bodyLine=166.06 bodyTilt=75.61 ankleVis=0.8",
+        "t=20.5 bodyLine=165.97 bodyTilt=75.84 ankleVis=0.8"
+      ],
+      "reps": [
+        {
+          "i": 1,
+          "score": 75,
+          "min": 101,
+          "issues": [
+            "go_lower"
+          ]
+        },
+        {
+          "i": 2,
+          "score": 75,
+          "min": 100,
+          "issues": [
+            "go_lower"
+          ]
+        },
+        {
+          "i": 3,
+          "score": 75,
+          "min": 102,
+          "issues": [
+            "go_lower"
+          ]
+        },
+        {
+          "i": 4,
+          "score": 75,
+          "min": 108,
+          "issues": [
+            "go_lower"
+          ]
+        },
+        {
+          "i": 5,
+          "score": 100,
+          "min": 97,
+          "issues": []
+        }
+      ]
+    },
+    "wallMs": 47990
+  },
+  "curl": {
+    "live": {
+      "perf": {
+        "fps": 23.652311027863966,
+        "inferEma": 13.48846610571535,
+        "frameEma": 13.748731689970873,
+        "delegate": "GPU",
+        "frames": 265,
+        "p50": 13.5,
+        "p95": 18.5
+      },
+      "reps": 1
+    },
+    "bench": {
+      "n": 200,
+      "delegate": "GPU",
+      "resolution": "540x960",
+      "inferP50": 10.200000001117587,
+      "inferP95": 14.300000000745058,
+      "inferMean": 10.693999999994412,
+      "pipelineP50": 10.300000000745058,
+      "pipelineP95": 14.5,
+      "maxFps": 97.08737863375381,
+      "modelLoadMs": 764.3000000007451,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028A1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "replay": {
+      "frames": 241,
+      "poseFoundPct": 100,
+      "minAngle": 71.67697095427985,
+      "maxAngle": 155.6496549616875,
+      "values": [
+        "t=0 upperArm=22.39 torsoLean=15.98 ankleVis=0.35",
+        "t=0.25 upperArm=18.96 torsoLean=15.53 ankleVis=0.41",
+        "t=0.5 upperArm=16.33 torsoLean=18.98 ankleVis=0.45",
+        "t=0.75 upperArm=25.49 torsoLean=22.69 ankleVis=0.42",
+        "t=1 upperArm=28.84 torsoLean=24.02 ankleVis=0.43",
+        "t=1.25 upperArm=30.14 torsoLean=23.15 ankleVis=0.36",
+        "t=1.5 upperArm=31.57 torsoLean=22.25 ankleVis=0.33",
+        "t=1.75 upperArm=34.25 torsoLean=21.53 ankleVis=0.34",
+        "t=2 upperArm=32.05 torsoLean=16.02 ankleVis=0.33",
+        "t=2.25 upperArm=35 torsoLean=18.8 ankleVis=0.28",
+        "t=2.5 upperArm=33.59 torsoLean=18.49 ankleVis=0.26",
+        "t=2.75 upperArm=32.87 torsoLean=21.55 ankleVis=0.31",
+        "t=3 upperArm=31.46 torsoLean=23.99 ankleVis=0.37",
+        "t=3.25 upperArm=31.64 torsoLean=24.95 ankleVis=0.36",
+        "t=3.5 upperArm=29.14 torsoLean=24 ankleVis=0.3",
+        "t=3.75 upperArm=19.17 torsoLean=20.26 ankleVis=0.37",
+        "t=4 upperArm=17.46 torsoLean=13.56 ankleVis=0.42",
+        "t=4.25 upperArm=23.34 torsoLean=12.44 ankleVis=0.49",
+        "t=4.5 upperArm=21.21 torsoLean=13.19 ankleVis=0.49",
+        "t=4.75 upperArm=17.07 torsoLean=18.3 ankleVis=0.48",
+        "t=5 upperArm=20.67 torsoLean=21.84 ankleVis=0.46",
+        "t=5.25 upperArm=25.65 torsoLean=24.24 ankleVis=0.42",
+        "t=5.5 upperArm=25.3 torsoLean=24.3 ankleVis=0.41",
+        "t=5.75 upperArm=32.56 torsoLean=23.62 ankleVis=0.32",
+        "t=6 upperArm=34.92 torsoLean=20.83 ankleVis=0.26",
+        "t=6.25 upperArm=34.09 torsoLean=19.58 ankleVis=0.29",
+        "t=6.5 upperArm=34.92 torsoLean=17.45 ankleVis=0.29",
+        "t=6.75 upperArm=34.6 torsoLean=16.51 ankleVis=0.35",
+        "t=7 upperArm=35.43 torsoLean=17.61 ankleVis=0.34",
+        "t=7.25 upperArm=34.53 torsoLean=15.97 ankleVis=0.34",
+        "t=7.5 upperArm=32.42 torsoLean=16.84 ankleVis=0.3",
+        "t=7.75 upperArm=32.92 torsoLean=18.1 ankleVis=0.31",
+        "t=8 upperArm=32.92 torsoLean=19.14 ankleVis=0.31",
+        "t=8.25 upperArm=32.74 torsoLean=22.41 ankleVis=0.33",
+        "t=8.5 upperArm=29.03 torsoLean=22.97 ankleVis=0.33",
+        "t=8.75 upperArm=29.75 torsoLean=24.05 ankleVis=0.29",
+        "t=9 upperArm=18.52 torsoLean=17.17 ankleVis=0.32",
+        "t=9.25 upperArm=12.92 torsoLean=12.05 ankleVis=0.39",
+        "t=9.5 upperArm=23.78 torsoLean=10.22 ankleVis=0.44",
+        "t=9.75 upperArm=21.7 torsoLean=10.53 ankleVis=0.44",
+        "t=10 upperArm=12.45 torsoLean=13.63 ankleVis=0.46"
+      ],
+      "reps": [
+        {
+          "i": 1,
+          "score": 100,
+          "min": 75,
+          "issues": []
+        }
+      ]
+    },
+    "wallMs": 29865
+  },
+  "liveOverflow": false,
+  "summaryOverflow": false,
+  "camera": {
+    "hasStream": true,
+    "hint": "Step back so your whole body is in frame",
+    "perf": {
+      "fps": 19.803940984248563,
+      "inferEma": 13.55561625082985,
+      "frameEma": 13.581696549299354,
+      "delegate": "GPU",
+      "frames": 58,
+      "p50": 12,
+      "p95": 22.700000001117587
+    }
+  }
+}
