@@ -5,7 +5,7 @@
 **A real-time AI workout form coach that runs entirely in your browser.**
 It counts squats, push-ups and bicep curls from your webcam, scores every rep, and tells you what to fix out loud, all on-device.
 
-### [▶ Live demo: __LIVE_URL__](__LIVE_URL__)
+### [▶ Live demo: https://formcoach-nine.vercel.app](https://formcoach-nine.vercel.app)
 
 _No camera? Hit **Run demo** to watch it coach a bundled sample clip._
 

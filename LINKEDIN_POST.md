@@ -20,7 +20,7 @@ The most useful lesson: my first version counted zero squats on a front-facing v
 
 Built with Next.js, TypeScript, Tailwind, MediaPipe and Motion. Deployed free on Vercel.
 
-🔗 Try it (there's a demo mode if you don't have a camera): __LIVE_URL__
+🔗 Try it (there's a demo mode if you don't have a camera): https://formcoach-nine.vercel.app
 💻 Code: https://github.com/Zazathorat/formcoach
 
 I'm looking for software engineering internships, especially in AI/ML, computer vision or frontend. I'd love to connect!
